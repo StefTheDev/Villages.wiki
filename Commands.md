@@ -6,14 +6,14 @@ Accepts a pending request. The requests are as follows:
 * Disbanding
 * Kicking
   
-
+  
 **/village claim**  
 Claims a village chunk based on the following:
 * Chunk is inside wilderness.
 * Chunk is outside of a village.
 * Player has CHUNK_CLAIM permission.
   
-
+  
 **/village create [village]**
 Villages can be created if the following things are met:
 * Player is not part of a village.
@@ -21,20 +21,20 @@ Villages can be created if the following things are met:
 * Sufficient permissions to create a village.
 * The village with the name specified isn't already existent. 
   
-
+  
 **/village deny**  
 Denies a pending request. The requests are as follows:
 * Invitations
 * Disbanding
 * Kicking
   
-
+  
 **/village disband**  
 Creates a village disband request:
 * When a player has permissions
 * If a player is the owner of the village.
   
-
+  
 /village help
 /village home
 /village invite [player]
